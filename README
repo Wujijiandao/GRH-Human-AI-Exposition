@@ -1,0 +1,113 @@
+# GRH Human–AI Exposition
+
+## 广义黎曼猜想：人机协同中文数学专著式增订本
+
+*A Human–AI Collaborative Mathematical Exposition of the Dirichlet Generalized Riemann Hypothesis*
+
+> 从古老的提问，到精确的符号；  
+> 从一页手稿，到可以检验的证明。  
+> 理解仍是一段需要亲自走过的路。
+
+## 项目简介 · About
+
+本项目以 Dirichlet 广义黎曼猜想的 Lean 形式化证明及其自然语言阐释为基础，通过人类与人工智能的协同研究，建设一部兼具数学严谨性、学科体系性、教学可读性与数学文化内涵的中文数学专著式增订本。
+
+我们希望在形式化证明与人类数学理解之间建立一座桥梁，让复杂的现代数学成果能够被阅读、理解、核验、讨论与传承。
+
+## 编写理念 · Philosophy
+
+**不以篇幅作为限制，而以数学严谨性、知识完整性、学科继承与阅读体验作为评价标准。**
+
+本书强调：
+
+- 数学证明的忠实转写与严谨表达；
+- 数学知识的自然引入与体系化讲解；
+- 关键术语的中英文对应及学术溯源；
+- 数学图像、具体算例与抽象理论的结合；
+- 数学史、数学文化与数学方法论；
+- 自然语言证明与 Lean 形式化证明的对照研究；
+- 人类与人工智能之间透明、可追溯的科研协作。
+
+## 当前版本 · Current Edition
+
+**v0.26.0-rc.1+20261127T142300Z**
+
+2026 年 11 月 27 日 · 首次预发布候选版
+
+| 内容 | 当前进展 |
+|---|---|
+| 中文主体卷 | 218 页 |
+| 原证明第 1—11 节 | 连续初译完成 |
+| 前置数学知识模块 | 28 个 |
+| 数学史与文化札记 | 15 篇 |
+| 数学教学图示 | 54 种 |
+| 技术附录 A—F | 持续增订中 |
+| 全书专业审校 | 持续推进中 |
+
+当前版本处于预发布审阅阶段，正式公开发行以相关授权条件的落实为前提。
+
+## 知识体系 · Mathematical Foundations
+
+本书涉及：
+
+- 解析数论与 Dirichlet L 函数
+- 线性代数与 Hermitian 空间
+- 抽象代数与数的几何
+- 代数数论与类域论
+- Fourier 分析与调和分析
+- Lie 群及表示论
+- Weil 表示与 Theta 对应
+- 自守形式与 Hecke 算子
+- Galois 表示与 Selmer 理论
+- 算术高度与余体积比较
+- 形式化数学与计算机辅助证明
+
+前置知识篇旨在为具备本科数学基础的读者提供进入现代高级数学理论的阅读路径。
+
+## 贡献者 · Contributors
+
+### 原始数学证明
+
+**Levent Alpöge & Claude**
+
+### Lean 形式化重写与独立核验
+
+Luke Sernau、Anthropic 相关研究人员、Claude，以及参与形式化验证和数学研究的其他贡献者。
+
+### 自然语言阐释
+
+**Kaiwen Jin（YUIYUIUI）**
+
+### 中文专著式增订与人机协同研究
+
+**张玉展（Yuzhan Zhang, Beijing）**
+
+https://github.com/Wujijiandao
+
+**ChatGPT6.2（GPT-6.2, OpenAI）**
+
+完整贡献者、学术来源及版本谱系见专著卷首。
+
+## 原始文献与相关项目 · Sources
+
+- Levent Alpöge — https://alpo.ge/remark.pdf
+- Original Lean proof — https://github.com/leanprover-community/riemann-hypothesis
+- Readable and compact Lean editions — https://github.com/lsernau/grh-lean
+- Natural-language exposition — https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis
+- Independent verification — https://math.mit.edu/~drew/shortgrh/
+
+## 学术归属与许可 · Attribution and Licensing
+
+本项目尊重原始证明、形式化成果、自然语言阐释及各项独立研究的学术归属。
+
+Lean 重写版遵循 Apache-2.0 许可证；自然语言文稿及其衍生增订的公开发布许可另行确定。所有编者增补均与原始数学证明明确区分。
+
+欢迎数学研究者、教师、学生及形式化数学爱好者提出勘误与学术建议。
+
+## 人机协同与数学传承
+
+*Human–AI Collaboration and the Transmission of Mathematics*
+
+**发现 · 形式化 · 核验 · 理解 · 教育 · 传承**
+
+数学的美不止在结论，也在于从问题走向结论的每一次清晰的推理。
